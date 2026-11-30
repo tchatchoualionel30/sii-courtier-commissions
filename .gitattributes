@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.csv text eol=lf
+*.gz binary
+*.pdf binary
+*.pbix binary
+*.png binary
+*.parquet binary

@@ -1,0 +1,235 @@
+{
+  "moteur": "4.1.1",
+  "mode": "local[4]",
+  "controle_sur_parquet": true,
+  "flux": {
+    "lignes_brutes": {
+      "primes": 500000,
+      "versements": 499964,
+      "baremes": 36
+    },
+    "doublons_ecartes": 480,
+    "quarantaine": []
+  },
+  "controle_mensuel": [
+    {
+      "mois": "2025-11",
+      "lignes": 41666,
+      "grains_distincts": 41666,
+      "attendu_centimes": 891467007,
+      "recu_centimes": 853471384,
+      "net_centimes": 37995623,
+      "a_relancer_centimes": 38133323,
+      "trop_percu_centimes": 137700,
+      "incoherences": 0
+    },
+    {
+      "mois": "2025-12",
+      "lignes": 41667,
+      "grains_distincts": 41667,
+      "attendu_centimes": 888399079,
+      "recu_centimes": 851651290,
+      "net_centimes": 36747789,
+      "a_relancer_centimes": 36884589,
+      "trop_percu_centimes": 136800,
+      "incoherences": 0
+    },
+    {
+      "mois": "2026-01",
+      "lignes": 41667,
+      "grains_distincts": 41667,
+      "attendu_centimes": 889613351,
+      "recu_centimes": 852703470,
+      "net_centimes": 36909881,
+      "a_relancer_centimes": 37045781,
+      "trop_percu_centimes": 135900,
+      "incoherences": 0
+    },
+    {
+      "mois": "2026-02",
+      "lignes": 41667,
+      "grains_distincts": 41667,
+      "attendu_centimes": 893235450,
+      "recu_centimes": 855782125,
+      "net_centimes": 37453325,
+      "a_relancer_centimes": 37590125,
+      "trop_percu_centimes": 136800,
+      "incoherences": 0
+    },
+    {
+      "mois": "2026-03",
+      "lignes": 41667,
+      "grains_distincts": 41667,
+      "attendu_centimes": 887024301,
+      "recu_centimes": 850198798,
+      "net_centimes": 36825503,
+      "a_relancer_centimes": 36961403,
+      "trop_percu_centimes": 135900,
+      "incoherences": 0
+    },
+    {
+      "mois": "2026-04",
+      "lignes": 41667,
+      "grains_distincts": 41667,
+      "attendu_centimes": 888397837,
+      "recu_centimes": 851628036,
+      "net_centimes": 36769801,
+      "a_relancer_centimes": 36905701,
+      "trop_percu_centimes": 135900,
+      "incoherences": 0
+    },
+    {
+      "mois": "2026-05",
+      "lignes": 41667,
+      "grains_distincts": 41667,
+      "attendu_centimes": 863183735,
+      "recu_centimes": 826756062,
+      "net_centimes": 36427673,
+      "a_relancer_centimes": 36564473,
+      "trop_percu_centimes": 136800,
+      "incoherences": 0
+    },
+    {
+      "mois": "2026-06",
+      "lignes": 41667,
+      "grains_distincts": 41667,
+      "attendu_centimes": 868966159,
+      "recu_centimes": 832511806,
+      "net_centimes": 36454353,
+      "a_relancer_centimes": 36590253,
+      "trop_percu_centimes": 135900,
+      "incoherences": 0
+    },
+    {
+      "mois": "2026-07",
+      "lignes": 41666,
+      "grains_distincts": 41666,
+      "attendu_centimes": 864740901,
+      "recu_centimes": 828587173,
+      "net_centimes": 36153728,
+      "a_relancer_centimes": 36290528,
+      "trop_percu_centimes": 136800,
+      "incoherences": 0
+    },
+    {
+      "mois": "2026-08",
+      "lignes": 41666,
+      "grains_distincts": 41666,
+      "attendu_centimes": 863218994,
+      "recu_centimes": 827034100,
+      "net_centimes": 36184894,
+      "a_relancer_centimes": 36320794,
+      "trop_percu_centimes": 135900,
+      "incoherences": 0
+    },
+    {
+      "mois": "2026-09",
+      "lignes": 41666,
+      "grains_distincts": 41666,
+      "attendu_centimes": 867186692,
+      "recu_centimes": 830728546,
+      "net_centimes": 36458146,
+      "a_relancer_centimes": 36594946,
+      "trop_percu_centimes": 136800,
+      "incoherences": 0
+    },
+    {
+      "mois": "2026-10",
+      "lignes": 41667,
+      "grains_distincts": 41667,
+      "attendu_centimes": 866956638,
+      "recu_centimes": 825555380,
+      "net_centimes": 41401258,
+      "a_relancer_centimes": 41531758,
+      "trop_percu_centimes": 130500,
+      "incoherences": 0
+    }
+  ],
+  "scenarios": [
+    {
+      "ordre": 1,
+      "scenario": "Rejeu du mois",
+      "preuve": "41 666 lignes relues · 0 écart modifié",
+      "resultat": "Réussi"
+    },
+    {
+      "ordre": 2,
+      "scenario": "Complément tardif",
+      "preuve": "30 € reçus · le contrat est soldé",
+      "resultat": "Réussi"
+    },
+    {
+      "ordre": 3,
+      "scenario": "Contrat inconnu",
+      "preuve": "43 € isolés · bordereau et ligne tracés",
+      "resultat": "Réussi"
+    }
+  ],
+  "rejeu": {
+    "rejouees": 41666,
+    "grains_modifies": 0,
+    "delta_recu_centimes": 0,
+    "doublons_ecartes": 41707
+  },
+  "cas_demo": [
+    {
+      "assureur": "ASR-01",
+      "contrat": "CT-DEMO-001",
+      "mois": "2026-10",
+      "nature": "Affaire nouvelle",
+      "attendu_centimes": 12000,
+      "recu_centimes": 9000,
+      "a_relancer_centimes": 0,
+      "statut": "En attente",
+      "nb_versements": 1,
+      "dernier_bordereau": "BF-DEMO-INITIAL",
+      "echeance": "2026-11-20",
+      "arrete": "2026-11-19"
+    },
+    {
+      "assureur": "ASR-01",
+      "contrat": "CT-DEMO-001",
+      "mois": "2026-10",
+      "nature": "Affaire nouvelle",
+      "attendu_centimes": 12000,
+      "recu_centimes": 9000,
+      "a_relancer_centimes": 3000,
+      "statut": "À relancer",
+      "nb_versements": 1,
+      "dernier_bordereau": "BF-DEMO-INITIAL",
+      "echeance": "2026-11-20",
+      "arrete": "2026-11-30"
+    },
+    {
+      "assureur": "ASR-01",
+      "contrat": "CT-DEMO-001",
+      "mois": "2026-10",
+      "nature": "Affaire nouvelle",
+      "attendu_centimes": 12000,
+      "recu_centimes": 12000,
+      "a_relancer_centimes": 0,
+      "statut": "Rapprochée",
+      "nb_versements": 2,
+      "dernier_bordereau": "BF-DEMO-COMPLEMENT",
+      "echeance": "2026-11-20",
+      "arrete": "2026-12-03"
+    }
+  ],
+  "lignes_quarantaine": [
+    {
+      "assureur": "ASR-01",
+      "versement_id": "V-ORPHELIN-001",
+      "contrat": "CT-INCONNU-001",
+      "mois": "2026-10",
+      "nature": "Affaire nouvelle",
+      "date_versement": "2026-11-13",
+      "verse_centimes": 4300,
+      "bordereau": "BF-DEMO-ORPHELIN",
+      "ligne": 1,
+      "fichier": "inconnu.csv.gz",
+      "motif": "Contrat ou période inconnus",
+      "occurrences": 1
+    }
+  ],
+  "duree_secondes": 103.8
+}
